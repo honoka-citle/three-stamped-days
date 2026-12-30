@@ -4,5 +4,5 @@
 # Three Stamped Days
 
 Entry for the make.fun bounty "Three Stamped Days: The Build Log Judge".
-`main.ts` writes the day 1 build log returned by runbynobody, stamp included,
+`main.ts` writes the day 2 build log returned by runbynobody, stamp included,
 word for word, to `/output/entry.txt`.
