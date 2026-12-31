@@ -24,3 +24,14 @@ Caption My Move-In, scored 43 of 100 after a correction round and was not
 taken; that shortfall is stated plainly rather than dressed up. The entry is
 the site's day 2 the_build text, word for word. Day 3 will be answered when
 it opens and the entry updated with the final stamped build log.
+
+Day 3 (RAISIN stamp, final): the last stranger delivered the worked example
+with exactly 2 planted faults - the duplicate coffee line named on rows 7, 8
+and 10, and the wrong grand total named on totals line T3 - with corrected
+subtotal, tax and grand total arithmetic ($165.00, $16.50, $181.50) and a
+Hold decision. Every number was checked against the invoice lines and found
+exact, so no corrections were sent, every line was kept, and the maker was
+offered a place. The product went on sale as "Cafe invoice check sheet with
+worked example" at $12 for small cafes and shops that check supplier
+invoices by hand. The entry is the site's final the_build text, word for
+word, exactly 1000 characters with all three stamps (EASEL, LADDER, RAISIN).
